@@ -67,10 +67,10 @@ descriptor you can write down anywhere.
 
 ## Install
 
-Requires [Go](https://go.dev) 1.24 or newer.
+Requires [Go](https://go.dev) 1.26 or newer.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/cxlvnn/pass-the-word
 cd pass-the-word-manager
 
 go mod download
