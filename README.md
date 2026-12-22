@@ -41,7 +41,6 @@ Same inputs + same recipe = same password. Every time. On every platform.
 - [Project structure](#project-structure)
 - [FAQ](#faq)
 - [Status and disclaimer](#status-and-disclaimer)
-- [License](#license)
 
 ---
 
